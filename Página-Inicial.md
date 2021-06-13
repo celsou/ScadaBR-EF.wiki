@@ -1,1 +1,0 @@
-Bem-vindo à Wiki do ScadaBR-EF! Se você procura uma documentação completa sobre o software, infelizmente você não encontrará o que procura aqui. Esta Wiki possui algumas poucas páginas abordando questões pontuais do ScadaBR-EF. Se você precisar de ajuda, pode dar uma olhada no [Fórum do ScadaBR](http://forum.scadabr.com.br/).
