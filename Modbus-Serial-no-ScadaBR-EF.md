@@ -6,7 +6,7 @@ Uma vez que o Modbus Serial não funciona adequadamente no ScadaBR 1.1 (que foi 
 
 ![Mensagem de erro do data source Modbus Serial](https://i.ibb.co/F0gfDDV/Erro-mb-serial.png)
 
-Até o Release 1 do ScadaBR-EF o acesso ao _data source_ Modbus Serial não era permitido.
+Até o Release 1 (inclusive) do ScadaBR-EF o acesso ao _data source_ Modbus Serial não era permitido.
 
 ## Release 2 e alterações experimentais
 
