@@ -1,4 +1,4 @@
-### AVISO IMPORTANTE: O uso da NRJavaSerial é experimental, os procedimentos aqui indicados podem não funcionar ou serem instáveis!
+### AVISO IMPORTANTE: Esta página está defasada e só aplica ao Release 2 e versões mais antigas do ScadaBR-EF. A partir do Release 3, a NRJavaSerial já é adotada como padrão, substituindo a RXTX.
 ---
  
 ## O que é a NRJavaSerial?
@@ -17,7 +17,10 @@ A principal diferença que a NRJavaSerial apresenta é, portanto, a maneira que 
 ## Como substituir a RXTX pela NRJavaSerial?
 A substituição da RXTX pela NRJavaSerial depende da versão do ScadaBR-EF que você está usando.
 
-#### Versão testing
+#### Release 3+
+A partir do Release 3, a NRJavaSerial já é usada por padrão. Nenhuma alteração é necessária.
+
+#### Versão testing (Release 2)
 Se você é um entusiasta, sabe instalar arquivos WAR manualmente e quer apenas testar se o uso da NRJavaSerial funciona, sem se preocupar com estabilidade, você pode baixar a versão _testing_ do [Release 2 do ScadaBR-EF](https://github.com/celsou/ScadaBR-EF/releases/tag/v2). Esta versão já foi compilada no Eclipse usando a NRJavaSerial como padrão, bastando instalá-la no Tomcat e testar.
 
 #### Outras versões do Release 2
